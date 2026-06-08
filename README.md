@@ -1,2 +1,20 @@
-# encrypt_tool.py
-AES-256-GCM encryption tool for Python scripts with self-decrypting executable output. Encrypt .py files into password-protected launchers.
+# 🔐 Python Encrypt Tool
+
+Инструмент для шифрования Python-скриптов с самодешифрируемым исполняемым выводом. Защитите ваш код паролем и распространяйте в виде зашифрованных файлов `.enc.py` с проверкой целостности.
+
+## ✨ Возможности
+
+- **AES-256-GCM** - промышленный стандарт шифрования
+- **Аутентификация** - обнаружение изменений/повреждений файла
+- **Самодостаточность** - зашифрованный файл содержит всё для расшифровки
+- **Чистый Python** - не требует дополнительных зависимостей на стороне расшифровки
+- **Простота** - шифрование одной командой
+
+## 📋 Требования
+
+### Для шифрования (encrypt_tool.py):
+```bash
+pip install pycryptodome
+git clone https://github.com/theqarden/python-encrypt-tool
+cd python-encrypt-tool
+pip install -r requirements.txt
