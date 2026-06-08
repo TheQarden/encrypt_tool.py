@@ -12,7 +12,7 @@
 
 ## ❗ Требования
 
-### (encrypt_tool.py)
+### (encrypt_tool.py):
 ```bash
 pip install pycryptodome
 git clone https://github.com/theqarden/python-encrypt-tool
